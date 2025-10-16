@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    
+    background-color: #0C1C2C;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+nav.aba_menu {
+    background-color: #0C1C2C;
+    height: 60px;
+    margin: 0;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center
+} 
+nav a.logo {
+    font-weight: 700;
+    font-size: 15px;
+    color: white;
+    text-decoration: none;
+    margin-left: 50px;
+}
+nav ul {
+    display: flex;
+    margin-left: auto;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+    padding-right: 50px;
+}
+
+nav a{
+    position: relative;
+    color: white;
+    text-decoration: none;
+    padding: 6px 8px;
+    font-weight: 600;
+    font-size: 18px;
+    transition: color 0.3s ease; 
+}
+
+nav a:hover {
+    color: #80d4ff;
+    position: relative;
+    transform: scale(0.05)
+}
+
+hr.menu {
+    border: none;
+    border-top: 1px solid #d1d5db;
+    opacity: 0.4;
+    margin: 0;
+}
+main {
+    width: 90%;
+    margin: 0 auto;
+}
+h1.Titulo_serviços {
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+}
+div.servicos {
+    display: flex;
+    justify-content: flex-start;
+    flex: 1 1 300px;   
+    max-width: 1200px;
+    gap: 40px;
+    margin-top: 50px;
+}
+div.Manutencao {
+    background-color: #0f1f30;
+    border-radius: 20px; 
+    padding: 10px 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+div.Manutencao:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3)
+}
+
+div.imagem {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    margin-bottom: 15px; 
+
+}
+div.Manutencao img {
+    height: 80px;
+}
+div.servicos h2 {
+    color: white;
+    text-align: center;
+    padding-bottom: 15px;
+}
+div.servicos p {
+    text-align: justify;
+    color: white;
+}
+
+h1.Contacto {
+    margin-top: 100px;
+    margin-bottom: 50px;
+    text-align: center;
+    color: white;
+}
+
+form.formulario_contato {
+    margin: 50px 300px;
+}
+div.linha_campos {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+form.formulario_contato input, form.formulario_contato textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #04aaf1;
+    border-radius: 5px;
+    background-color: transparent;
+    color: #fff;
+    font-size: 15px;
+    outline: none;
+}
+
+form.formulario_contato input::placeholder, form.formulario_contato textarea::placeholder {
+    color: #ccc
+}
+
+form.formulario_contato textarea {
+    min-height: 120px;
+    resize: vertical;
+    margin-bottom: 20px;
+}
+div.botao {
+    display: flex;
+    justify-content: center;
+}
+button {
+    background-color: #04aaf1;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+button:hover {
+    transform: scale(1.05);
+    background-color: #80d4ff;
+}

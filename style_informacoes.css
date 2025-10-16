@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    
+    background-color: #0C1C2C;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+nav.aba_menu {
+    background-color: #0C1C2C;
+    height: 60px;
+    margin: 0;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center
+} 
+nav a.logo {
+    font-weight: 700;
+    font-size: 15px;
+    color: white;
+    text-decoration: none;
+    margin-left: 50px;
+}
+nav ul {
+    display: flex;
+    margin-left: auto;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+    padding-right: 50px;
+}
+
+nav a{
+    position: relative;
+    color: white;
+    text-decoration: none;
+    padding: 6px 8px;
+    font-weight: 600;
+    font-size: 18px;
+    transition: color 0.3s ease; 
+}
+
+nav a:hover {
+    color: #80d4ff;
+    position: relative;
+    transform: scale(0.05)
+}
+
+hr.menu {
+    border: none;
+    border-top: 1px solid #d1d5db;
+    opacity: 0.4;
+    margin: 0;
+}
+
+
+h1.Titulo, h1.Titulo_Formacao, h1.Habilidades, h1.Titulo_Idiomas, h1.Titulo_projetos {
+    padding-top: 30px;
+    padding-left: 5%;
+    color: white;
+}
+
+
+p.Primeiro_paragrafo {
+    margin: 20px auto;
+    text-align: justify;
+    width: 90%;
+    max-width: 1200px;
+    background-color: #0f1f30;
+    padding: 10px 20px;
+    border: 2px solid #04aaf1;
+    border-radius: 20px; 
+    color: white;
+}
+
+
+div.Formacao {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    margin: 20px auto;
+    gap: 20px;
+    width: 90%;
+    max-width: 1200px;
+}
+
+div.Formacao_Academica, div.Formacao_profissional {
+    background-color: #0f1f30;
+    padding: 10px 20px;
+    border-radius: 20px;
+    flex: 1 1 300px;
+    color: white;
+    border: 2px solid #04aaf1;
+    border-radius: 20px; 
+}
+
+div.Formacao_Academica h2, div.Formacao_profissional h2 {
+    padding-bottom: 7px;
+    font-size: 20px;
+}
+
+
+div.Colunas_Habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1200px;
+}
+
+div.habilidades_tecnicas, div.Habilidades_comunicacao, div.Habilidades_Pessoais {
+    flex: 1 1 300px;
+    font-size: 15px;
+    background-color: #0f1f30;
+    padding: 10px 20px;
+    border: 2px solid #04aaf1;
+    border-radius: 20px; 
+    color: white;
+    
+}
+
+div.Habilidades_comunicacao h2, div.habilidades_tecnicas h2, div.Habilidades_Pessoais h2 {
+    padding-bottom: 7px;
+    font-size: 20px;
+}
+
+div.Idiomas {
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+
+.Idiomas table {
+    width: 90%;
+    max-width: 800px;
+    border-collapse: collapse;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.Idiomas th, .Idiomas td {
+    border: 1px solid #04aaf1;
+    padding: 10px;
+    text-align: center;
+    color: white
+}
+
+.Idiomas th {
+    background-color: #0C1C2C;
+    color: white;
+    font-weight: bold; 
+}
+
+div.botao {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+a.botao {
+    display: inline-block;
+    margin-bottom: 50px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    padding: 12px 24px;
+    background-color: #04aaf1;
+    cursor: pointer;
+    font-weight: 600;
+    color: white;
+
+}
+a.botao:hover {
+    transform: scale(1.05);
+    background-color: #80d4ff;
+}
